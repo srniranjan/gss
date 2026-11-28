@@ -1,4 +1,6 @@
 - name: "Dr. G. S. Palaksha"
+  role: "Vice-President"
+  role_summary: "Retired Deputy Chief of Medical Services, HAL Hospital &middot; Bengaluru"
   founder: true
   photo: photos/members/01.jpeg
   details:
@@ -69,6 +71,8 @@
     - label: "Other"
       value: "Married with three children and two grandchildren. Interests: sports and reading novels."
 - name: "Sri M. G. Rudrappa Gowda"
+  role: "Joint Secretary"
+  role_summary: "Agriculturist &middot; Madanabavi, Nyamathi"
   founder: true
   photo: photos/members/03.jpeg
   details:
@@ -126,6 +130,8 @@
     - label: "Other service"
       value: "Served as an academic resource person for the Department of Education. Trained under the Government of India&rsquo;s Centre for Cultural Resources and Training. Served as President of the Kannada Sahitya Parishat, Honnali Taluk. Has lectured at many seminars."
 - name: "Sri B. M. Renukaiah"
+  role: "Secretary"
+  role_summary: "Tax consultant &middot; Chinnikatte, Nyamathi"
   founder: true
   photo: photos/members/05.jpeg
   details:
@@ -146,6 +152,8 @@
     - label: "Current role"
       value: "Secretary, Guru Shishya Sangama Public Charitable Trust, Nyamathi"
 - name: "Sri Shivappa Kodikoppa"
+  role: "Treasurer"
+  role_summary: "President, Sadhu Samaja, Nyamathi &middot; Agriculturist"
   founder: true
   photo: photos/members/06.jpeg
   details:
@@ -435,6 +443,8 @@
     - label: "Current role"
       value: "Trustee, Guru Shishya Sangama Public Charitable Trust (R), Nyamathi"
 - name: "Sri Thirthalingappa D."
+  role: "President"
+  role_summary: "Retired government employee &middot; Shivamogga"
   initials: TD
   founder: true
   details:

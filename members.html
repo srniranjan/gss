@@ -14,31 +14,15 @@ description: "Office-bearers, founding trustees and members of Guru Shishya Sang
 
     <h2>Office-bearers</h2>
     <div class="officers">
+      {%- assign roles = "President,Vice-President,Treasurer,Secretary,Joint Secretary" | split: "," %}
+      {%- for role in roles %}
+      {%- assign officer = site.data.members | where: "role", role | first %}
       <div class="officer">
-        <div class="role">President</div>
-        <h3>Sri Thirthalingappa D.</h3>
-        <p>Retired government employee &middot; Shivamogga</p>
+        <div class="role">{{ role }}</div>
+        <h3>{{ officer.name }}</h3>
+        <p>{{ officer.role_summary }}</p>
       </div>
-      <div class="officer">
-        <div class="role">Vice-President</div>
-        <h3>Dr. Palaksha G. S.</h3>
-        <p>Retired Medical Superintendent, HAL Hospital &middot; Bengaluru</p>
-      </div>
-      <div class="officer">
-        <div class="role">Treasurer</div>
-        <h3>Sri Shivappa G. Kodikoppa</h3>
-        <p>President, Sadhu Samaja, Nyamathi &middot; Agriculturist</p>
-      </div>
-      <div class="officer">
-        <div class="role">Secretary</div>
-        <h3>Sri Renukaiah B. M.</h3>
-        <p>Tax consultant &middot; Chinnikatte, Nyamathi</p>
-      </div>
-      <div class="officer">
-        <div class="role">Joint Secretary</div>
-        <h3>Sri M. G. Rudrappa Gowda</h3>
-        <p>Agriculturist &middot; Madanabavi, Nyamathi</p>
-      </div>
+      {%- endfor %}
     </div>
 
     <h2>How the Trust is governed</h2>
