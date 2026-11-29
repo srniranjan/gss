@@ -2,9 +2,9 @@
   photo: photos/members/01.jpeg
   details:
     - label: "Date of birth"
-      value: "15/05/1947"
+      value: "15 May 1947"
     - label: "Address"
-      value: "Bengaluru"
+      value: "Bengaluru, Karnataka"
     - label: "Parents"
       value: "Late Sri Shekharappa, Late Smt. Basamma"
     - label: "Spouse and children"
@@ -56,7 +56,7 @@
     - label: "Date of birth"
       value: "26 September 1951"
     - label: "Address"
-      value: "United States of America"
+      value: "Albany, New York, USA"
     - label: "Parents"
       value: "Dr. Shekharappa, Basamma"
     - label: "Spouse and children"
@@ -73,9 +73,9 @@
   photo: photos/members/03-new.jpeg
   details:
     - label: "Date of birth"
-      value: "16/09/1953"
+      value: "16 September 1953"
     - label: "Address"
-      value: "Bengaluru"
+      value: "Bengaluru, Karnataka"
     - label: "Parents"
       value: "Smt. Ujjamma, Sri M. G. Veerappa Patel"
     - label: "Spouse and children"
@@ -104,9 +104,9 @@
   photo: photos/members/04.jpeg
   details:
     - label: "Date of birth"
-      value: "06/09/1954"
+      value: "6 September 1954"
     - label: "Address"
-      value: "Ganjeenahalli, Chatnahalli (PO), Nyamathi Taluk"
+      value: "Ganjeenahalli, Karnataka"
     - label: "Parents"
       value: "Sri Sogilu Rudrappa, Smt. Veeramma"
     - label: "Spouse and children"
@@ -127,9 +127,9 @@
   photo: photos/members/05.jpeg
   details:
     - label: "Date of birth"
-      value: "01/07/1961"
+      value: "1 July 1961"
     - label: "Address"
-      value: "Chinnikatte Village, Nyamathi Taluk"
+      value: "Chinnikatte, Karnataka"
     - label: "Parents"
       value: "Late Sri B. M. Basappaiah, Smt. Veeramma"
     - label: "Spouse and children"
@@ -144,9 +144,9 @@
   photo: photos/members/06.jpeg
   details:
     - label: "Date of birth"
-      value: "20/08/1955"
+      value: "20 August 1955"
     - label: "Address"
-      value: "Kodikoppa Village, Nyamathi Taluk"
+      value: "Kodikoppa, Karnataka"
     - label: "Parents"
       value: "Sri Halappa, Smt. Basamma"
     - label: "Spouse and children"
@@ -161,9 +161,9 @@
   photo: photos/members/07.jpeg
   details:
     - label: "Date of birth"
-      value: "12/04/1939"
+      value: "12 April 1939"
     - label: "Address"
-      value: "Nyamathi"
+      value: "Nyamathi, Karnataka"
     - label: "Parents"
       value: "Sri Halappa, Halamma"
     - label: "Spouse and children"
@@ -178,9 +178,9 @@
   photo: photos/members/08.jpeg
   details:
     - label: "Date of birth"
-      value: "23/09/1950"
+      value: "23 September 1950"
     - label: "Address"
-      value: "Bengaluru"
+      value: "Bengaluru, Karnataka"
     - label: "Parents"
       value: "Late Sri Gurushanthappa, Late Smt. Kotturamma"
     - label: "Spouse and children"
@@ -195,9 +195,9 @@
   photo: photos/members/09.jpeg
   details:
     - label: "Date of birth"
-      value: "22/07/1956"
+      value: "22 July 1956"
     - label: "Address"
-      value: "Kodachagondanahalli, Nyamathi Taluk, Davanagere District"
+      value: "Kodachagondanahalli, Karnataka"
     - label: "Parents"
       value: "Basappa, Iramma"
     - label: "Spouse and children"
@@ -214,9 +214,9 @@
   photo: photos/members/10.jpeg
   details:
     - label: "Date of birth"
-      value: "10/04/1953"
+      value: "10 April 1953"
     - label: "Address"
-      value: "Bidaragadde, Honnali Taluk, Davanagere District &mdash; 577217"
+      value: "Bidaragadde, Karnataka"
     - label: "Parents"
       value: "Dundyappa, Parvathamma"
     - label: "Spouse and children"
@@ -237,9 +237,9 @@
   photo: photos/members/11.jpeg
   details:
     - label: "Date of birth"
-      value: "25/11/1950"
+      value: "25 November 1950"
     - label: "Address"
-      value: "Arabagatte, Honnali Taluk"
+      value: "Arabagatte, Karnataka"
     - label: "Parents"
       value: "Sri Basavappa, Smt. Gowramma"
     - label: "Spouse and children"
@@ -254,9 +254,9 @@
   photo: photos/members/12.jpeg
   details:
     - label: "Date of birth"
-      value: "01/05/1950"
+      value: "1 May 1950"
     - label: "Address"
-      value: "Kyathinakoppa, Chinnikatte (PO), Nyamathi Taluk"
+      value: "Kyathinakoppa, Karnataka"
     - label: "Parents"
       value: "Late Sri Hiriyappa Gowda, Late Smt. Girijamma"
     - label: "Spouse and children"
@@ -277,9 +277,9 @@
   photo: photos/members/13.jpeg
   details:
     - label: "Date of birth"
-      value: "04/04/1964"
+      value: "4 April 1964"
     - label: "Address"
-      value: "Shikaripura"
+      value: "Shikaripura, Karnataka"
     - label: "Parents"
       value: "Basavanyappa D., Parvathamma"
     - label: "Spouse"
@@ -292,9 +292,9 @@
   photo: photos/members/14.jpeg
   details:
     - label: "Date of birth"
-      value: "04/03/1963"
+      value: "4 March 1963"
     - label: "Address"
-      value: "Shivamogga"
+      value: "Shivamogga, Karnataka"
     - label: "Parents"
       value: "Late Sri Eshwarappa, Smt. Gowramma, Danihalli"
     - label: "Spouse and children"
@@ -307,9 +307,9 @@
   photo: photos/members/15.png
   details:
     - label: "Date of birth"
-      value: "06/02/1983"
+      value: "6 February 1983"
     - label: "Address"
-      value: "Madanabavi, Nyamathi Taluk"
+      value: "Madanabavi, Karnataka"
     - label: "Parents"
       value: "Sri Singappa, Smt. Karibasamma"
     - label: "Spouse and children"
@@ -322,7 +322,7 @@
   photo: photos/members/16.jpeg
   details:
     - label: "Address"
-      value: "No. 47, Rajeev Gandhi Nagar Road, Vishwaneedam Post, Sunkadakatte, Bengaluru &mdash; 560091"
+      value: "Bengaluru, Karnataka"
     - label: "Education"
       value: "B.E. (Mechanical)"
     - label: "Position"
@@ -331,9 +331,9 @@
   photo: photos/members/17.jpeg
   details:
     - label: "Date of birth"
-      value: "15/08/1950"
+      value: "15 August 1950"
     - label: "Address"
-      value: "Sogilu Village, Nyamathi Taluk"
+      value: "Sogilu, Karnataka"
     - label: "Parents"
       value: "Prabhuvappa D., Shankaramma"
     - label: "Spouse and children"
@@ -346,9 +346,9 @@
   photo: photos/members/20.jpeg
   details:
     - label: "Date of birth"
-      value: "28/08/1985"
+      value: "28 August 1985"
     - label: "Address"
-      value: "Surahonne, Nyamathi"
+      value: "Surahonne, Karnataka"
     - label: "Parents"
       value: "Sri M. Virupakshappa, Smt. Sarojamma"
     - label: "Spouse and children"
@@ -361,9 +361,9 @@
   photo: photos/members/21.jpeg
   details:
     - label: "Date of birth"
-      value: "26/06/1955"
+      value: "26 June 1955"
     - label: "Address"
-      value: "Sri Uma Maheshwari Nilaya, near the Travellers&rsquo; Bungalow, Nyamathi"
+      value: "Nyamathi, Karnataka"
     - label: "Parents"
       value: "Sri Rudrappa, Smt. Gowramma"
     - label: "Spouse and children"
@@ -378,38 +378,38 @@
   photo: photos/members/22.jpeg
   details:
     - label: "Address"
-      value: "Honnali"
+      value: "Honnali, Karnataka"
     - label: "Current role"
       value: "Member of the Karnataka Legislative Assembly"
 - name: "Sri N. Revanasiddappa"
   honorary: true
-  place: "Nyamathi"
+  place: "Nyamathi, Karnataka"
   position: "Retired professor"
 - name: "Sri S. Sadashivappa"
   honorary: true
-  place: "Surahonne"
+  place: "Surahonne, Karnataka"
   position: "Retired assistant director"
 - name: "Dr. Malik Ingalagi"
   honorary: true
-  place: "Haveri"
+  place: "Haveri, Karnataka"
   position: "Retired principal"
 - name: "Sri H. Theerthappa"
   honorary: true
-  place: "Arundi"
+  place: "Arundi, Karnataka"
   position: "Retired engineer"
 - name: "Sri D. M. Nagaraj"
   honorary: true
-  place: "Basavanahalli"
+  place: "Basavanahalli, Karnataka"
   position: "Retired college principal"
 - name: "Sri Harsha Rudrappa Gowda"
   honorary: true
-  place: "Bangalore"
+  place: "Bengaluru, Karnataka"
   position: "Product Manager"
 - name: "Sri Santosh Rudrappa Gowda"
   honorary: true
-  place: "Seattle, U.S.A"
+  place: "Seattle, Washington, USA"
   position: "Product Leader, E-Commerce"
 - name: "Sri Pradeep Palaksha"
   honorary: true
-  place: "Chesterfield, Missouri, U.S.A"
+  place: "Chesterfield, Missouri, USA"
   position: "Vice President at Mastercard"
