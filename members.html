@@ -14,7 +14,7 @@ description: "Office-bearers, founding trustees and members of Guru Shishya Sang
 
     <h2>Office-bearers</h2>
     <div class="officers">
-      {%- assign roles = "President,Vice-President,Treasurer,Secretary,Joint Secretary" | split: "," %}
+      {%- assign roles = "President,Vice-President,Treasurer,Secretary" | split: "," %}
       {%- for role in roles %}
       {%- assign officer = site.data.members | where: "role", role | first %}
       <div class="officer">

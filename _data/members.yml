@@ -71,7 +71,7 @@
     - label: "Other"
       value: "Married with three children and two grandchildren. Interests: sports and reading novels."
 - name: "Sri M. G. Rudrappa Gowda"
-  role: "Joint Secretary"
+  role: "President"
   role_summary: "Agriculturist &middot; Madanabavi, Nyamathi"
   founder: true
   photo: photos/members/03.jpeg
@@ -442,15 +442,3 @@
       value: "Retired college principal"
     - label: "Current role"
       value: "Trustee, Guru Shishya Sangama Public Charitable Trust (R), Nyamathi"
-- name: "Sri Thirthalingappa D."
-  role: "President"
-  role_summary: "Retired government employee &middot; Shivamogga"
-  initials: TD
-  founder: true
-  details:
-    - label: "Background"
-      value: "Retired government employee"
-    - label: "Place"
-      value: "Shivamogga"
-    - label: "Role"
-      value: "President, Guru Shishya Sangama Public Charitable Trust (R), Nyamathi"
