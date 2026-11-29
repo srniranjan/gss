@@ -462,11 +462,3 @@
       value: "Retired Assistant Registrar of Co-operative Societies"
     - label: "Place"
       value: "Surahonne, Nyamathi"
-- name: "Dr. Jagadish Nuchhin"
-  initials: JN
-  founder: true
-  details:
-    - label: "Background"
-      value: "Government doctor"
-    - label: "Place"
-      value: "Gadag"
