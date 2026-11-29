@@ -806,7 +806,25 @@ figcaption {
   inset: 0;
   background-size: cover;
   background-position: center;
-  animation: drift 22s ease-in-out infinite alternate;
+  opacity: 0;
+  animation: drift 22s ease-in-out infinite alternate, hero-fade 30s infinite;
+}
+
+.hero-bg:first-child {
+  opacity: 1;
+}
+
+.hero-bg:nth-child(2) { animation-delay: 0s, 6s; }
+.hero-bg:nth-child(3) { animation-delay: 0s, 12s; }
+.hero-bg:nth-child(4) { animation-delay: 0s, 18s; }
+.hero-bg:nth-child(5) { animation-delay: 0s, 24s; }
+
+@keyframes hero-fade {
+  0% { opacity: 0; }
+  5% { opacity: 1; }
+  20% { opacity: 1; }
+  25% { opacity: 0; }
+  100% { opacity: 0; }
 }
 
 .hero::before {
@@ -926,6 +944,54 @@ figcaption {
   font-weight: 600;
 }
 
+.story {
+  display: grid;
+  gap: 3rem;
+  margin-top: 2.5rem;
+}
+
+.chapter {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.chapter img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.chapter:nth-child(even) img {
+  order: 2;
+}
+
+.chapter .when {
+  display: inline-block;
+  padding: 0.2rem 0.8rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.chapter h3 {
+  margin: 0.7rem 0 0.6rem;
+  font-size: 1.35rem;
+  color: var(--primary-deep);
+}
+
+.chapter p,
+.chapter ul {
+  margin: 0 0 0.6rem;
+}
+
 .mv {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1031,6 +1097,10 @@ figcaption {
   transform: translateX(5px);
 }
 
+.home .story-sec {
+  background: var(--accent-soft);
+}
+
 .home .pillars-sec {
   background: var(--primary-soft);
 }
@@ -1080,6 +1150,10 @@ figcaption {
 .emblem img {
   width: 100%;
   height: auto;
+}
+
+.emblem p:last-child {
+  margin-bottom: 0;
 }
 
 .emblem .motto {
@@ -1154,9 +1228,14 @@ figcaption {
   }
 
   .mv,
+  .chapter,
   .work-grid,
   .pillars {
     grid-template-columns: 1fr;
+  }
+
+  .chapter:nth-child(even) img {
+    order: 0;
   }
 
   .strip {
