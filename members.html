@@ -1,20 +1,21 @@
 ---
 layout: default
 title: "Trustees & Members"
-description: "Office-bearers, founding trustees and members of Guru Shishya Sangama Public Charitable Trust."
+description: "Office-bearers, trustees and honorary trustees of Guru Shishya Sangama Public Charitable Trust."
 ---
 
     <h1 class="page-title">Trustees &amp; Members</h1>
     <p class="lede">
-      Fifteen founding trustees &mdash; retired government officers, doctors, teachers, farmers,
-      engineers and professionals &mdash; each contributed to the Trust&rsquo;s corpus at its
-      formation in March 2024. The founders serve as permanent trustees for life.
-      They are joined by members who support the Trust&rsquo;s work.
+      The Trust was formed in March 2024 by retired government officers, doctors, teachers,
+      farmers, engineers and professionals, each of whom contributed to its corpus. The founders
+      serve as permanent trustees for life. They are joined by trustees and honorary trustees
+      who support the Trust&rsquo;s work.
     </p>
+
+    {%- assign roles = "Founder,President,Vice-President,Treasurer,Secretary" | split: "," %}
 
     <h2>Office-bearers</h2>
     <div class="officers">
-      {%- assign roles = "President,Vice-President,Treasurer,Secretary" | split: "," %}
       {%- for role in roles %}
       {%- assign officer = site.data.members | where: "role", role | first %}
       <div class="officer">
@@ -37,9 +38,17 @@ description: "Office-bearers, founding trustees and members of Guru Shishya Sang
       maintains the Trust&rsquo;s minutes, accounts and records.
     </p>
 
-    <h2>Profiles</h2>
+    {%- assign trustees = "" | split: "" %}
+    {%- for role in roles %}
+    {%- assign holder = site.data.members | where: "role", role %}
+    {%- assign trustees = trustees | concat: holder %}
+    {%- endfor %}
+    {%- assign others = site.data.members | where_exp: "m", "m.role == nil and m.honorary != true" %}
+    {%- assign trustees = trustees | concat: others %}
 
-{% for member in site.data.members %}
+    <h2>Trustees</h2>
+
+{% for member in trustees %}
     <div class="member">
       {%- if member.photo %}
       <img class="member-photo" src="{{ member.photo }}" alt="Portrait of {{ member.name }}">
@@ -47,7 +56,7 @@ description: "Office-bearers, founding trustees and members of Guru Shishya Sang
       <div class="member-photo placeholder">{{ member.initials }}</div>
       {%- endif %}
       <div>
-        <h2>{{ member.name }}{% if member.founder %} <span class="tag">Founding trustee</span>{% endif %}</h2>
+        <h2>{{ member.name }}{% if member.role %} <span class="tag">{{ member.role }}</span>{% endif %}</h2>
         <div class="table-wrap">
           <table>
             <tbody>
@@ -60,3 +69,15 @@ description: "Office-bearers, founding trustees and members of Guru Shishya Sang
       </div>
     </div>
 {% endfor %}
+
+    <h2>Honorary trustees</h2>
+    <div class="table-wrap">
+      <table>
+        <tbody>
+          {%- assign honorary = site.data.members | where: "honorary", true %}
+          {%- for member in honorary %}
+          <tr><th>{{ member.name }}</th><td>{{ member.place }} &middot; {{ member.position }}</td></tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
