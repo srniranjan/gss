@@ -7,8 +7,8 @@ lightbox: true
 
     <h1 class="page-title">Activities</h1>
     <p class="lede">
-      The Trust works out of Nyamathi, Davangere district, where its first programme brings
-      computer education to government school students.
+      The Trust works out of Nyamathi, Davangere district, where it brings
+      computer education, science labs and modern teaching techniques to government school students.
     </p>
 
 {% for activity in site.data.activities %}
@@ -24,31 +24,15 @@ lightbox: true
           <figcaption>{{ photo.caption }}</figcaption>
         </figure>
         {%- endfor %}
+        {%- if activity.video %}
+        <figure>
+          <a class="video-tile" href="https://www.youtube.com/watch?v={{ activity.video }}" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/{{ activity.video }}/hqdefault.jpg" alt="Video thumbnail &mdash; opens on YouTube" loading="lazy">
+            <span class="play-button">&#9658;</span>
+          </a>
+          <figcaption>Video of the press coverage.</figcaption>
+        </figure>
+        {%- endif %}
       </div>
     </div>
 {% endfor %}
-
-    <div class="activity">
-      <h2>Video</h2>
-      <p>
-        Watch the Trust&rsquo;s work on video. The clip opens on YouTube in a new tab.
-      </p>
-      <div class="video-grid">
-        <a class="video-wrapper" href="https://www.youtube.com/watch?v=xkBt4E5O1TE" target="_blank" rel="noopener">
-          <img src="https://img.youtube.com/vi/xkBt4E5O1TE/hqdefault.jpg" alt="Video thumbnail &mdash; opens on YouTube">
-          <span class="play-button">&#9658;</span>
-        </a>
-      </div>
-    </div>
-
-    <div class="activity">
-      <h2>Planned work</h2>
-      <p>
-        The Trust intends to widen its work to concessional
-        schooling for poor students, direct support for talented and disabled students, seminars,
-        social relief, encouragement of art and music in rural areas, and participation in
-        government education schemes.
-      </p>
-      <p><a href="vision.html">See all eight objectives &rarr;</a></p>
-    </div>
-

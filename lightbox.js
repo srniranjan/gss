@@ -1,5 +1,5 @@
 (function () {
-  const images = Array.from(document.querySelectorAll('.gallery img'));
+  const images = Array.from(document.querySelectorAll('.gallery figure > img'));
   if (!images.length) return;
 
   const dialog = document.createElement('dialog');

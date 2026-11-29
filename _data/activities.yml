@@ -1,3 +1,66 @@
+- title: "Dedication of the computer lab &mdash; February 2023"
+  description: >-
+    Before the Trust was formed, Dr. Divakar Murthy donated 25 computers and accessories, worth
+    over &#8377;10 lakh, to the Government Girls&rsquo; High School, Nyamathi, in memory of his
+    parents. The computer lab and training centre was dedicated on 18 February 2023 in the
+    presence of the Swamiji of Saneehalli Mutt. Dr. Divakar Murthy was later felicitated by the
+    school and the community.
+  video: xkBt4E5O1TE
+  photos:
+    - src: photos/inauguration/05.jpeg
+      alt: "Guests and teachers on a decorated stage beneath the computer lab inauguration banner dated 18-02-2023"
+      caption: "The computer lab inauguration, 18 February 2023."
+    - src: photos/inauguration/06.jpeg
+      alt: "A guest greeting the audience on stage beneath the inauguration banner"
+      caption: "Welcoming the guests."
+    - src: photos/inauguration/07.jpeg
+      alt: "A speaker addressing the gathering from a podium"
+      caption: "Addressing the gathering."
+    - src: photos/lab_dedication_2023/01.jpeg
+      alt: "Guests seated at a decorated table before a chalkboard welcome banner, one speaking into a microphone"
+      caption: "The felicitation programme for Dr. Divakar Murthy."
+    - src: photos/lab_dedication_2023/06.jpeg
+      alt: "Guests lighting a ceremonial lamp at a decorated table"
+      caption: "Lighting the lamp."
+    - src: photos/lab_dedication_2023/03.jpeg
+      alt: "Trustees and guests presenting a framed memento to a seated guest"
+      caption: "Presenting a memento to Dr. Divakar Murthy."
+    - src: photos/lab_dedication_2023/04.jpeg
+      alt: "A guest with his hand on a student's shoulder as she works at a computer"
+      caption: "Dr. Divakar Murthy with a student in the lab."
+    - src: photos/lab_dedication_2023/05.jpeg
+      alt: "Guests watching a student in uniform working at a computer"
+      caption: "Students at the donated computers."
+    - src: photos/lab_dedication_2023/02.jpeg
+      alt: "A large group of trustees, guests and teachers standing together in a hall"
+      caption: "Guests, teachers and well-wishers."
+
+- title: "Inauguration of the Trust &mdash; August 2024"
+  description: >-
+    The Trust was formally inaugurated on 13 August 2024 at Nyamathi, in the presence of Sri Panditharadhya Shivacharya
+    Swamiji, pontiff of the Sri Mutt in Sanehalli and dignitaries of the town. Its first aims were announced: running computer
+    education, appointing a computer teacher, scholarships for deserving students, and crash
+    courses for NEET and CET students in Honnali and Nyamathi taluks.
+  photos:
+    - src: photos/trust_launch_2024/01.jpeg
+      alt: "Trustees garlanding and welcoming the Swamiji on arrival"
+      caption: "Welcoming Swamiji."
+    - src: photos/trust_launch_2024/02.jpeg
+      alt: "Guests seated on a decorated stage beneath the Trust's banner as a speaker addresses them"
+      caption: "Dignitaries at the inauguration."
+    - src: photos/trust_launch_2024/03.jpeg
+      alt: "Trustees and guests ligthing the ceremonial lamp"
+      caption: "Trustees and guests ligthing the ceremonial lamp"
+    - src: photos/trust_launch_2024/04.jpeg
+      alt: "A guest greeting the gathering beneath the banner dated 13-08-2024, with the Swamiji seated"
+      caption: "Ex Honnali MLA, M.P. Renukacharya gracing the occasion "
+    - src: photos/trust_launch_2024/05.jpeg
+      alt: "Trustees watching schoolgirls working at computers"
+      caption: "Trustees with students in the computer lab."
+    - src: photos/trust_launch_2024/06.jpeg
+      alt: "Schoolgirls in uniform standing with trustees and guests"
+      caption: "Students with trustees and guests."
+
 - title: "Computer lab inauguration &mdash; KPS School, 22 November 2025"
   description: >-
     The Trust opened a new computer lab at KPS School with a day of celebration &mdash; a ribbon
@@ -6,7 +69,7 @@
   photos:
     - src: photos/kps_2025/01.jpg
       alt: "Trustees and guests cutting the ribbon at the door of the new computer lab"
-      caption: "Cutting the ribbon to open the new computer lab."
+      caption: "Ribbon cutting"
     - src: photos/kps_2025/02.jpg
       alt: "Students working at the new computers as trustees and guests look on"
       caption: "Students at work on the new computers."
@@ -22,15 +85,12 @@
     - src: photos/kps_2025/06.jpg
       alt: "Trustees and guests lighting the ceremonial lamp on a decorated stage"
       caption: "Lighting the lamp to open the ceremony."
-    - src: photos/kps_2025/07.jpg
-      alt: "A guest addressing the gathering from a flower-decked podium beneath the Trust's banner"
-      caption: "Addressing the gathering beneath the Trust&rsquo;s banner."
     - src: photos/kps_2025/08.jpg
       alt: "A student in school uniform welcoming a guest on stage"
-      caption: "Students welcomed the guests on stage."
+      caption: "Welcoming the guests on stage."
     - src: photos/kps_2025/09.jpg
       alt: "A senior guest seated on stage holding a memento, surrounded by trustees and a student"
-      caption: "Felicitating a guest of honour."
+      caption: "Felicitating trustee Dr. Palaksha."
     - src: photos/kps_2025/10.jpg
       alt: "Students and villagers seated beneath a large decorated canopy"
       caption: "Students and families at the ceremony."
@@ -38,7 +98,25 @@
       alt: "Trustees and school staff seated around a long meeting table"
       caption: "Trustees meeting with the school."
 
-- title: "Computer education for girls &mdash; Nyamathi"
+- title: "Smart classrooms"
+  description: >-
+    The Trust has introduced interactive smart boards so that teachers can bring digital
+    lessons, documents and presentations into the classroom.
+  photos:
+    - src: photos/modern_teaching_facilities/01.jpeg
+      alt: "A teacher looking at folders and documents on a large wall-mounted smart board"
+      caption: "Opening lesson material on the smart board."
+    - src: photos/modern_teaching_facilities/02.jpeg
+      alt: "A teacher touching the home screen of a large smart board"
+      caption: "Learning to use the smart board."
+    - src: photos/modern_teaching_facilities/03.jpeg
+      alt: "Trustees, teachers and staff standing in front of a newly installed smart board"
+      caption: "Trustees and staff with a newly installed smart board."
+    - src: photos/modern_teaching_facilities/04.jpeg
+      alt: "A man demonstrating a smart board on a mobile stand"
+      caption: "Demonstrating a mobile smart board."
+
+- title: "Computer education"
   description: >-
     The Trust runs a computer section on the premises of the Government Girls&rsquo; High
     School at Nyamathi. Students learn on desktop machines with supervised instruction, giving
@@ -60,51 +138,11 @@
       alt: "A teacher helping students at computers in a long hall"
       caption: "A teacher guiding students during class."
 
-- title: "Smart classrooms"
-  description: >-
-    The Trust has introduced interactive smart boards so that teachers can bring digital
-    lessons, documents and presentations into the classroom.
-  photos:
-    - src: photos/modern_teaching_facilities/01.jpeg
-      alt: "A teacher looking at folders and documents on a large wall-mounted smart board"
-      caption: "Opening lesson material on the smart board."
-    - src: photos/modern_teaching_facilities/02.jpeg
-      alt: "A teacher touching the home screen of a large smart board"
-      caption: "Learning to use the smart board."
-    - src: photos/modern_teaching_facilities/03.jpeg
-      alt: "Trustees, teachers and staff standing in front of a newly installed smart board"
-      caption: "Trustees and staff with a newly installed smart board."
-    - src: photos/modern_teaching_facilities/04.jpeg
-      alt: "A man demonstrating a smart board on a mobile stand"
-      caption: "Demonstrating a mobile smart board."
-
-- title: "Setting up the computer lab"
-  description: >-
-    New desks were fitted and equipment brought in to set up the computer lab before classes began.
-  photos:
-    - src: photos/setup/01.jpeg
-      alt: "Collage of two men in an empty room with new wooden desks and stacked equipment boxes"
-      caption: "New desks and equipment arriving in the lab."
-
-- title: "Computer lab inauguration"
-  description: >-
-    The computer lab and training centre was formally inaugurated at a public function attended
-    by trustees, guests, teachers and students.
-  photos:
-    - src: photos/inauguration/05.jpeg
-      alt: "Guests and teachers on a decorated stage with a banner and a ceremonial lamp"
-      caption: "Guests and teachers on stage at the inauguration."
-    - src: photos/inauguration/06.jpeg
-      alt: "A guest greeting the audience on stage beneath the inauguration banner"
-      caption: "Welcoming the guests beneath the inauguration banner."
-    - src: photos/inauguration/07.jpeg
-      alt: "A speaker addressing the gathering from a podium"
-      caption: "Addressing the gathering."
-
-- title: "Trustees&rsquo; meetings"
+- title: "Trustees&rsquo; meetings and visits"
   description: >-
     The Board of Trustees meets at the Trust&rsquo;s office in the school premises. Trustees
-    gathered in June 2026 to light the ceremonial lamp and review the Trust&rsquo;s work.
+    gathered in June 2026 to light the ceremonial lamp and review the Trust&rsquo;s work. Trustees
+    also visit the schools and institutions the Trust works with.
   photos:
     - src: photos/inauguration/01.jpeg
       alt: "Trustees standing around a table lighting a ceremonial lamp beneath the Trust banner"
@@ -118,11 +156,6 @@
     - src: photos/inauguration/04.jpeg
       alt: "Trustees standing at the table beneath the Trust banner"
       caption: "Trustees at the Trust office."
-
-- title: "Trustees and visits"
-  description: >-
-    Trustees visit the schools and institutions the Trust works with.
-  photos:
     - src: photos/trustees_visits/01.jpeg
       alt: "Trustees, guests and teachers standing in front of a newly unveiled plaque"
       caption: "Trustees and guests at a plaque unveiling."

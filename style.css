@@ -686,54 +686,30 @@ figcaption {
 
 /* ---------- video ---------- */
 
-.video-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 1.25rem;
-}
-
-.video-wrapper {
+.video-tile {
   position: relative;
   display: block;
-  padding-bottom: 56.25%;
-  height: 0;
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow);
 }
-
-.video-wrapper img,
-.video-wrapper iframe {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border: 0;
-  transition: transform 0.6s;
+.gallery .video-tile img {
+  cursor: pointer;
 }
-
-.video-wrapper:hover img {
-  transform: scale(1.05);
-}
-
-.video-wrapper .play-button {
+.video-tile .play-button {
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 64px;
-  height: 64px;
-  line-height: 64px;
+  width: 56px;
+  height: 56px;
+  line-height: 56px;
   text-align: center;
-  font-size: 1.4rem;
+  font-size: 1.2rem;
   color: #fff;
   background: var(--primary);
   border-radius: 50%;
+  pointer-events: none;
   transition: transform 0.3s;
 }
-
-.video-wrapper:hover .play-button {
+.video-tile:hover .play-button {
   transform: translate(-50%, -50%) scale(1.1);
 }
 
