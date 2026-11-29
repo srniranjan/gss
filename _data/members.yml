@@ -454,11 +454,3 @@
       value: "Shivamogga"
     - label: "Role"
       value: "President, Guru Shishya Sangama Public Charitable Trust (R), Nyamathi"
-- name: "Sri B. Channabasappa"
-  initials: BC
-  founder: true
-  details:
-    - label: "Background"
-      value: "Retired Assistant Registrar of Co-operative Societies"
-    - label: "Place"
-      value: "Surahonne, Nyamathi"
