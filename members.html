@@ -43,7 +43,7 @@ description: "Office-bearers, trustees and honorary trustees of Guru Shishya San
     {%- assign holder = site.data.members | where: "role", role %}
     {%- assign trustees = trustees | concat: holder %}
     {%- endfor %}
-    {%- assign others = site.data.members | where_exp: "m", "m.role == nil and m.honorary != true" %}
+    {%- assign others = site.data.members | where_exp: "m", "m.role == nil" | where_exp: "m", "m.honorary != true" %}
     {%- assign trustees = trustees | concat: others %}
 
     <h2>Trustees</h2>
