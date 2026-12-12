@@ -559,8 +559,61 @@ th {
 
 /* ---------- activities ---------- */
 
+.activity-section {
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem;
+  margin: 3rem 0 1.5rem;
+}
+
 .activity {
   margin-bottom: 3.5rem;
+}
+
+.activity-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 2rem 0 2.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.activity-tabs button {
+  font: inherit;
+  font-weight: 600;
+  background: none;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+  padding: 0.7rem 1rem;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.activity-tabs button:hover {
+  color: var(--primary);
+}
+
+.activity-tabs button[aria-selected="true"] {
+  color: var(--primary-deep);
+  border-bottom-color: var(--primary);
+}
+
+.activity-tabs .count {
+  display: inline-block;
+  min-width: 1.5em;
+  padding: 0 0.4em;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--primary-deep);
+  font-size: 0.8rem;
+}
+
+.activity-tabs:not([hidden]) ~ .activity-panel .activity-section {
+  display: none;
 }
 
 .gallery {

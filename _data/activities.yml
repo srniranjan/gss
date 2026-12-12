@@ -37,8 +37,10 @@
 
 - title: "Inauguration of the Trust &mdash; August 2024"
   description: >-
-    The Trust was formally inaugurated on 13 August 2024 at Nyamathi, in the presence of Sri Panditharadhya Shivacharya
-    Swamiji, pontiff of the Sri Mutt in Sanehalli and dignitaries of the town. Its first aims were announced: running computer
+    The Trust was formally inaugurated by Dr. Kiran Kumar (ISRO Scientist and ex-Chairman) and Dr. K. Siddappa
+    (ex-Vice Chancellor, Bangalore University) on 13 August 2024 at Nyamathi, in the presence of Sri Panditharadhya
+    Shivacharya Swamiji, pontiff of the Sri Mutt in Sanehalli, Sri D. G. Shanthana Gowda, MLA for the Honnali Assembly
+    constituency, and other dignitaries of the town. Its first aims were announced: running computer
     education, appointing a computer teacher, scholarships for deserving students, and crash
     courses for NEET and CET students in Honnali and Nyamathi taluks.
   photos:
@@ -98,7 +100,27 @@
       alt: "Trustees and school staff seated around a long meeting table"
       caption: "Trustees meeting with the school."
 
+- title: "Taluk-level science exhibition and debate competition &mdash; 19 December 2026"
+  status: upcoming
+  description: >-
+    Starting this year, the Trust conducts an annual Nyamathi taluk-level science exhibition and
+    debate competition for high school students, in memory of the late Dr. G. Shekarappa and the
+    late Sri Veerappa Patel of Madanabavi. The first edition is on Saturday, 19 December 2026, at
+    the Government Girls&rsquo; High School, Nyamathi. Chief guests: Sri D. G. Shanthana Gowda,
+    MLA, Honnali and Nyamathi taluks; Sri S. Rudre Gowda, former MLC and KPSC member; Dr. G. S.
+    Palaksha, senior psychiatrist and retired deputy director, HAL Hospital, Bengaluru; and Sri
+    M. P. Renukacharya, former MLA, Honnali and Nyamathi taluks. Winning teams and best speakers
+    of the debate, and winners of the science exhibition, each receive a rolling shield.
+  photos:
+    - src: photos/competitions_2026/debate-shield.jpeg
+      alt: "The rolling shield for the taluk-level debate competition, bearing portraits of Dr. G. Shekarappa and Sri Veerappa Patel"
+      caption: "The rolling shield for the debate competition."
+    - src: photos/competitions_2026/science-shield.jpeg
+      alt: "The rolling shield for the taluk-level science exhibition, bearing portraits of Dr. G. Shekarappa and Sri Veerappa Patel"
+      caption: "The rolling shield for the science exhibition."
+
 - title: "Smart classrooms"
+  status: ongoing
   description: >-
     The Trust has introduced interactive smart boards so that teachers can bring digital
     lessons, documents and presentations into the classroom.
@@ -117,6 +139,7 @@
       caption: "Demonstrating a mobile smart board."
 
 - title: "Computer education"
+  status: ongoing
   description: >-
     The Trust runs a computer section on the premises of the Government Girls&rsquo; High
     School at Nyamathi. Students learn on desktop machines with supervised instruction, giving
@@ -139,6 +162,7 @@
       caption: "A teacher guiding students during class."
 
 - title: "Trustees&rsquo; meetings and visits"
+  status: ongoing
   description: >-
     The Board of Trustees meets at the Trust&rsquo;s office in the school premises. Trustees
     gathered in June 2026 to light the ceremonial lamp and review the Trust&rsquo;s work. Trustees

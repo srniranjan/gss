@@ -69,7 +69,7 @@
       value: "8th rank in the university in the first year of medical school. Numerous publications in American and international medical journals."
 - name: "Sri M. G. Rudrappa Gowda"
   role: "President"
-  role_summary: "Agriculturist &middot; Madanabavi, Nyamathi"
+  role_summary: "Retired Airport Executive &middot; Madanabavi, Nyamathi"
   photo: photos/members/03-new.jpeg
   details:
     - label: "Date of birth"
@@ -83,7 +83,7 @@
     - label: "Education"
       value: "B.Sc., B.E. (Electronics &amp; Communication)"
     - label: "Position"
-      value: "Private business"
+      value: "Retired Airport Executive"
     - label: "Service"
       value: |
         <ol>
@@ -95,7 +95,6 @@
           <li>Bangalore International Airport, with Siemens India</li>
           <li>General Manager, Utilities, Qatar International Airport</li>
         </ol>
-        Retired in 2021.
     - label: "Awards"
       value: "Best Engineer of the Year 1999, Saudi BinLaden Group, Saudi Arabia"
 - name: "Sri S. R. Basavarajappa"
@@ -374,14 +373,29 @@
       value: "Retired principal, First Grade College, Honnali"
     - label: "Other service"
       value: "Served as a CDC nominee at government schools and colleges. Served as chairman and member of the Political Science Board of Examiners, Davangere University. Served as an NSS coordinator."
-- name: "Sri D. G. Shanthanagowdru"
+- name: "Sri D. G. Shanthana Gowda"
   photo: photos/members/22.jpeg
   details:
+    - label: "Date of birth"
+      value: "8 December 1948"
     - label: "Address"
-      value: "Honnali, Karnataka"
-    - label: "Current role"
-      value: "Member of the Karnataka Legislative Assembly"
-- name: "Sri N. Revanasiddappa"
+      value: "Honnali, Davanagere district, Karnataka"
+    - label: "Position"
+      value: "Member of the Karnataka Legislative Assembly, Honnali constituency (AC-110)"
+    - label: "Political career"
+      value: "Three-term MLA from the Honnali Assembly constituency. Active member of legislative committees on public enterprises, SC/ST welfare and more."
+    - label: "Cooperative sector"
+      value: |
+        <ol>
+          <li>Director, Davanagere District Central Cooperative Bank</li>
+          <li>Director, Karnataka State Co-operative Marketing Federation Ltd., for five consecutive terms including the current one</li>
+          <li>Director of several sugar cooperatives in Davanagere district</li>
+        </ol>
+    - label: "Education sector"
+      value: "Has served as a syndicate member of universities across Karnataka; currently a syndicate member of Davangere University."
+    - label: "Family"
+      value: "Son of Sri Shankarappa Gowda, representative of the Mysore State (1936&ndash;41, 1941&ndash;46), given the title &ldquo;Lokaseva Niratha&rdquo; by Sri Jayachamarajendra Wadiyar. Elder brother Sri D. G. Basavana Gowda served twice as MLA for Honnali (1985, 1993). In 1972 the family gave 2,500 acres of farmland to farmers and farm labourers by recognising tenants&rsquo; rights."
+- name: "Prof. N. Revanasiddappa"
   honorary: true
   place: "Nyamathi, Karnataka"
   position: "Retired professor"
@@ -408,8 +422,8 @@
 - name: "Sri Santosh Rudrappa Gowda"
   honorary: true
   place: "Seattle, Washington, USA"
-  position: "Product Leader, E-Commerce"
+  position: "Senior Manager"
 - name: "Sri Pradeep Palaksha"
   honorary: true
-  place: "Chesterfield, Missouri, USA"
+  place: "St. Louis, Missouri, USA"
   position: "Vice President at Mastercard"

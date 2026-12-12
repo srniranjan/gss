@@ -11,7 +11,26 @@ lightbox: true
       computer education, science labs and modern teaching techniques to government school students.
     </p>
 
-{% for activity in site.data.activities %}
+{%- assign upcoming = site.data.activities | where: "status", "upcoming" %}
+{%- assign ongoing = site.data.activities | where: "status", "ongoing" %}
+{%- assign past = site.data.activities | where_exp: "a", "a.status == nil" %}
+{%- assign sections = "Upcoming|Ongoing programmes|Past events" | split: "|" %}
+{%- assign keys = "upcoming|ongoing|past" | split: "|" %}
+
+    <div class="activity-tabs" role="tablist" hidden>
+{%- for section in sections %}
+{%- case forloop.index %}{% when 1 %}{% assign group = upcoming %}{% when 2 %}{% assign group = ongoing %}{% else %}{% assign group = past %}{% endcase %}
+{%- if group.size > 0 %}
+      <button role="tab" aria-controls="{{ keys[forloop.index0] }}">{{ section }} <span class="count">{{ group.size }}</span></button>
+{%- endif %}
+{%- endfor %}
+    </div>
+{%- for section in sections %}
+{%- case forloop.index %}{% when 1 %}{% assign group = upcoming %}{% when 2 %}{% assign group = ongoing %}{% else %}{% assign group = past %}{% endcase %}
+{%- if group.size > 0 %}
+    <section class="activity-panel" id="{{ keys[forloop.index0] }}" role="tabpanel">
+    <h2 class="activity-section">{{ section }}</h2>
+{% for activity in group %}
     <div class="activity">
       <h2>{{ activity.title }}</h2>
       <p>
@@ -36,3 +55,6 @@ lightbox: true
       </div>
     </div>
 {% endfor %}
+    </section>
+{%- endif %}
+{%- endfor %}
