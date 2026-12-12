@@ -536,23 +536,28 @@ th {
   }
 
   .member th,
-  .member td {
+  .member td,
+  .honorary th,
+  .honorary td {
     display: block;
     width: auto;
     white-space: normal;
     overflow-wrap: anywhere;
   }
 
-  .member th {
+  .member th,
+  .honorary th {
     border-bottom: 0;
     padding-bottom: 0.3rem;
   }
 
-  .member td {
+  .member td,
+  .honorary td {
     padding-top: 0.4rem;
   }
 
-  .member tr:not(:last-child) td {
+  .member tr:not(:last-child) td,
+  .honorary tr:not(:last-child) td {
     border-bottom: 1px solid var(--border);
   }
 }
@@ -610,6 +615,37 @@ th {
   background: var(--primary-soft);
   color: var(--primary-deep);
   font-size: 0.8rem;
+}
+
+@media (max-width: 600px) {
+  .activity-tabs {
+    flex-wrap: nowrap;
+    gap: 0.25rem;
+    padding: 0.25rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--primary-soft);
+  }
+
+  .activity-tabs button {
+    flex: 1;
+    margin: 0;
+    padding: 0.55rem 0.4rem;
+    border: 0;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+
+  .activity-tabs button[aria-selected="true"] {
+    background: var(--card);
+    box-shadow: var(--shadow);
+  }
+
+  .activity-tabs .long,
+  .activity-tabs .count {
+    display: none;
+  }
 }
 
 .activity-tabs:not([hidden]) ~ .activity-panel .activity-section {

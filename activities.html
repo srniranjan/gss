@@ -21,7 +21,7 @@ lightbox: true
 {%- for section in sections %}
 {%- case forloop.index %}{% when 1 %}{% assign group = past %}{% when 2 %}{% assign group = ongoing %}{% else %}{% assign group = upcoming %}{% endcase %}
 {%- if group.size > 0 %}
-      <button role="tab" aria-controls="{{ keys[forloop.index0] }}">{{ section }} <span class="count">{{ group.size }}</span></button>
+      <button role="tab" aria-controls="{{ keys[forloop.index0] }}">{{ section | split: " " | first }}{% if section contains " " %}<span class="long"> {{ section | split: " " | last }}</span>{% endif %} <span class="count">{{ group.size }}</span></button>
 {%- endif %}
 {%- endfor %}
     </div>
