@@ -14,19 +14,19 @@ lightbox: true
 {%- assign upcoming = site.data.activities | where: "status", "upcoming" %}
 {%- assign ongoing = site.data.activities | where: "status", "ongoing" %}
 {%- assign past = site.data.activities | where_exp: "a", "a.status == nil" %}
-{%- assign sections = "Upcoming|Ongoing programmes|Past events" | split: "|" %}
-{%- assign keys = "upcoming|ongoing|past" | split: "|" %}
+{%- assign sections = "Past events|Ongoing programmes|Upcoming" | split: "|" %}
+{%- assign keys = "past|ongoing|upcoming" | split: "|" %}
 
     <div class="activity-tabs" role="tablist" hidden>
 {%- for section in sections %}
-{%- case forloop.index %}{% when 1 %}{% assign group = upcoming %}{% when 2 %}{% assign group = ongoing %}{% else %}{% assign group = past %}{% endcase %}
+{%- case forloop.index %}{% when 1 %}{% assign group = past %}{% when 2 %}{% assign group = ongoing %}{% else %}{% assign group = upcoming %}{% endcase %}
 {%- if group.size > 0 %}
       <button role="tab" aria-controls="{{ keys[forloop.index0] }}">{{ section }} <span class="count">{{ group.size }}</span></button>
 {%- endif %}
 {%- endfor %}
     </div>
 {%- for section in sections %}
-{%- case forloop.index %}{% when 1 %}{% assign group = upcoming %}{% when 2 %}{% assign group = ongoing %}{% else %}{% assign group = past %}{% endcase %}
+{%- case forloop.index %}{% when 1 %}{% assign group = past %}{% when 2 %}{% assign group = ongoing %}{% else %}{% assign group = upcoming %}{% endcase %}
 {%- if group.size > 0 %}
     <section class="activity-panel" id="{{ keys[forloop.index0] }}" role="tabpanel">
     <h2 class="activity-section">{{ section }}</h2>

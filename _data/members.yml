@@ -60,7 +60,7 @@
     - label: "Parents"
       value: "Dr. Shekharappa, Basamma"
     - label: "Spouse and children"
-      value: "Mythili Divakara; Ajay, Vijay"
+      value: "Mythili Divakara; Ajay, Sandeep, Vijay"
     - label: "Education"
       value: "MBBS, Mysore Medical College<br>MD, Albany Medical Center, Albany, New York, USA"
     - label: "Position"
@@ -69,7 +69,7 @@
       value: "8th rank in the university in the first year of medical school. Numerous publications in American and international medical journals."
 - name: "Sri M. G. Rudrappa Gowda"
   role: "President"
-  role_summary: "Retired Airport Executive &middot; Madanabavi, Nyamathi"
+  role_summary: "Retired Airport Executive &middot; Madanabavi"
   photo: photos/members/03-new.jpeg
   details:
     - label: "Date of birth"
